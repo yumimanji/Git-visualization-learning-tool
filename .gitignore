@@ -1,0 +1,25 @@
+# ── Python (backend) ──
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ── Node (frontend) handled by frontend/.gitignore ──
+node_modules/
+dist/
+
+# ── OS / editor ──
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.swp
+
+# ── Local scratch / debug (not part of the project) ──
+playwright_debug.js
+run_test.sh
+subagent问题.md

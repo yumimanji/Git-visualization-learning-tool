@@ -1,5 +1,7 @@
 # Git Visual Lab · Git 可视化学习实验室
 
+**简体中文** · [English](README.en.md)
+
 > 一个交互式的 Git 学习工具：边敲命令，边看提交图、分支指针和「工作区 / 暂存区 / 仓库」三态实时变化。专为「只会 `add` / `commit` / `push`，想真正搞懂 Git 在干什么」的人设计。
 
 <p align="center">
